@@ -17,6 +17,12 @@
 <a href="https://github.com/01Blob/dawam"><img src="images/about.webp" height="38" alt="التفاصيل: دوام AI"></a>
 </p>
 
+<p align="center"><a href="https://github.com/01Blob/neon-calculator"><img src="images/neon.webp" width="100%" alt="حاسبة النيون: خصم وضريبة وتقسيط، والناتج قدامك وأنت تكتب"></a></p>
+<p align="center">
+<a href="https://neon-hasiba.netlify.app/?go=install"><img src="images/install.webp" height="38" alt="ثبّت حاسبة النيون"></a>
+<a href="https://github.com/01Blob/neon-calculator"><img src="images/about.webp" height="38" alt="التفاصيل: حاسبة النيون"></a>
+</p>
+
 <p align="center"><a href="https://github.com/01Blob/bila-hifz"><img src="images/hifz.webp" width="100%" alt="بلا حفظ: راسل أي رقم في واتساب بدون ما تحفظه"></a></p>
 <p align="center">
 <a href="https://bilahifz.netlify.app/install/"><img src="images/install.webp" height="38" alt="ثبّت بلا حفظ"></a>
