@@ -2,7 +2,7 @@
 
 <p align="center"><img src="images/en-banner.webp" width="100%" alt="01Blob: free Arabic apps"></p>
 
-<p align="center">Pick an app and tap Install. All free, with no ads and no sign-up.<br><sub>Inside TikTok or Instagram? Open this page in your browser first.<br>Yumnak Calendar and Dawam AI work in Arabic and English, and Rasid in Arabic.</sub><br><sub><a href="README.md">العربية</a></sub></p>
+<p align="center">Pick an app and tap Install. All free, with no ads and no sign-up.<br><sub>Inside TikTok or Instagram? Open this page in your browser first.<br>Yumnak Calendar and Dawam AI work in Arabic and English, and Bila Hifz and Rasid in Arabic.</sub><br><sub><a href="README.md">العربية</a></sub></p>
 
 <p align="center"><a href="https://github.com/01Blob/taqwim-yamnak/blob/main/README.en.md"><img src="images/en-taqwim.webp" width="100%" alt="Yumnak Calendar: Hijri and Gregorian dates, prayer times and reminders"></a></p>
 <p align="center">
@@ -15,6 +15,12 @@
 <p align="center">
 <a href="https://dawamai.netlify.app/?install"><img src="images/en-install.webp" height="38" alt="Install Dawam AI"></a>
 <a href="https://github.com/01Blob/dawam/blob/main/README.en.md"><img src="images/en-about.webp" height="38" alt="Details: Dawam AI"></a>
+</p>
+
+<p align="center"><a href="https://github.com/01Blob/bila-hifz/blob/main/README.en.md"><img src="images/en-hifz.webp" width="100%" alt="Bila Hifz: Message any WhatsApp number without saving it"></a></p>
+<p align="center">
+<a href="https://bilahifz.netlify.app/install/"><img src="images/en-install.webp" height="38" alt="Install Bila Hifz"></a>
+<a href="https://github.com/01Blob/bila-hifz/blob/main/README.en.md"><img src="images/en-about.webp" height="38" alt="Details: Bila Hifz"></a>
 </p>
 
 <p align="center"><a href="https://github.com/01Blob/rasid/blob/main/README.en.md"><img src="images/en-rasid.webp" width="100%" alt="Rasid: Which GitHub projects are rising, explained in Arabic"></a></p>

@@ -17,6 +17,12 @@
 <a href="https://github.com/01Blob/dawam"><img src="images/about.webp" height="38" alt="التفاصيل: دوام AI"></a>
 </p>
 
+<p align="center"><a href="https://github.com/01Blob/bila-hifz"><img src="images/hifz.webp" width="100%" alt="بلا حفظ: راسل أي رقم في واتساب بدون ما تحفظه"></a></p>
+<p align="center">
+<a href="https://bilahifz.netlify.app/install/"><img src="images/install.webp" height="38" alt="ثبّت بلا حفظ"></a>
+<a href="https://github.com/01Blob/bila-hifz"><img src="images/about.webp" height="38" alt="التفاصيل: بلا حفظ"></a>
+</p>
+
 <p align="center"><a href="https://github.com/01Blob/rasid"><img src="images/rasid.webp" width="100%" alt="راصد: أي مشاريع قت هب تصعد الآن، وماذا تفعل؟"></a></p>
 <p align="center">
 <a href="https://git-toop.netlify.app/?install"><img src="images/install.webp" height="38" alt="ثبّت راصد"></a>
